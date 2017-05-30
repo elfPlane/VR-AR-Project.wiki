@@ -1,12 +1,16 @@
-# 1. Hand gesture recognition
+Scripts(AR)
+
+1. Hand gesture recognition
 
 A sample script that recognizes hand gestures and triggers events on AR objects
 
-`
 using UnityEngine;
 using System.Collections;
 using UnityEngine.SceneManagement;// scenemanagement import
-using Leap;public class fhsht_2 : MonoBehaviour {
+using Leap;
+
+
+public class fhsht_2 : MonoBehaviour {
 
    Controller controller;
    Hand grabHand = null;
@@ -136,15 +140,10 @@ using Leap;public class fhsht_2 : MonoBehaviour {
       TouchFlag = false;
    }
 }
-`
+2. Event
 
-
-
-
-# 2. Event
 A sample script of an event for a hand gesture and a link to a VR
 
-`
 using UnityEngine;
 using System.Collections;
 using UnityEngine.SceneManagement;// scenemanagement import
@@ -199,5 +198,3 @@ public class fisht : MonoBehaviour {
       source.PlayOneShot (Dance, 3.0f);
    }
 }
-
-`
