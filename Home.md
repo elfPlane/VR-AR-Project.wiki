@@ -1,22 +1,17 @@
-# **Introduction**
-***
+Welcome to the Educational-Experience-Tools-Based-On-VR-And-Hand-Gesture-Recognition
 
-### Welcome to the VR-AR-Project wiki!
+Introduction
 
-This wiki covers the installation and use of the project, and the commit of the code.
+- Recently, various VR applications have been developed according to the development of VR devices. The leap motion controller capable of recognizing the hand motion can increase the experience effect of the educational contents, but the development of the educational VR application using the leap motion controller is insufficient.
 
-Our project provides VR-AR interactive contents with fisherman AR object start & learning fish VR area!
+- In the VR environment, the hardware was configured to allow interaction through hand recognition, and a VR educational experience tools was created for students to learn fish information in a more interesting way.
 
-## Functions
-1. Provide AR object that react with hand gesture.
+Document Chapters
 
-2. Provide Deep Sea water VR area to educate children with virtual interactive 3d object.
+1. Getting Started
 
-3. Gives information about fish in VR area with catching fish games.
+2. System Architecture
 
+3. Example code (1)
 
-
-## Architecture
-![VR-AR logo](https://raw.githubusercontent.com/elfPlane/VR-AR-Project/master/Archicture.png)
-
-## Project Documentation
+4. Example code (2)
